@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhoob/OneDrive/Documents/FinSight-AI/week3/models/mlruns/851535105491345034/6f20c84fa04646468650a54d22c1e7e3/artifacts
+end_time: 1781701213834
+entry_point_name: ''
+experiment_id: '851535105491345034'
+lifecycle_stage: active
+run_id: 6f20c84fa04646468650a54d22c1e7e3
+run_name: LSTM_GOOGL
+run_uuid: 6f20c84fa04646468650a54d22c1e7e3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781701200147
+status: 3
+tags: []
+user_id: bhoob

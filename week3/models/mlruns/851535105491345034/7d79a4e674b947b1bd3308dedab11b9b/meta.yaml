@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhoob/OneDrive/Documents/FinSight-AI/week3/models/mlruns/851535105491345034/7d79a4e674b947b1bd3308dedab11b9b/artifacts
+end_time: 1781700643755
+entry_point_name: ''
+experiment_id: '851535105491345034'
+lifecycle_stage: active
+run_id: 7d79a4e674b947b1bd3308dedab11b9b
+run_name: LSTM_ICICIBANK.NS
+run_uuid: 7d79a4e674b947b1bd3308dedab11b9b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781700637775
+status: 3
+tags: []
+user_id: bhoob

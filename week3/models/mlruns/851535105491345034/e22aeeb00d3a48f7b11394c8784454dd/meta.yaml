@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhoob/OneDrive/Documents/FinSight-AI/week3/models/mlruns/851535105491345034/e22aeeb00d3a48f7b11394c8784454dd/artifacts
+end_time: 1781700675832
+entry_point_name: ''
+experiment_id: '851535105491345034'
+lifecycle_stage: active
+run_id: e22aeeb00d3a48f7b11394c8784454dd
+run_name: LSTM_HINDUNILVR.NS
+run_uuid: e22aeeb00d3a48f7b11394c8784454dd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781700668167
+status: 3
+tags: []
+user_id: bhoob

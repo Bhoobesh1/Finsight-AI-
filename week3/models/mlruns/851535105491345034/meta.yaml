@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/bhoob/OneDrive/Documents/FinSight-AI/week3/models/mlruns/851535105491345034
+creation_time: 1781700578162
+experiment_id: '851535105491345034'
+last_update_time: 1781700578162
+lifecycle_stage: active
+name: FinSight_LSTM_Price_Prediction

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+db/finsight.db
+.DS_Store

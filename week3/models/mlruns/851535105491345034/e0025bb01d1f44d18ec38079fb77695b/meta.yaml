@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhoob/OneDrive/Documents/FinSight-AI/week3/models/mlruns/851535105491345034/e0025bb01d1f44d18ec38079fb77695b/artifacts
+end_time: 1781700637763
+entry_point_name: ''
+experiment_id: '851535105491345034'
+lifecycle_stage: active
+run_id: e0025bb01d1f44d18ec38079fb77695b
+run_name: LSTM_HDFCBANK.NS
+run_uuid: e0025bb01d1f44d18ec38079fb77695b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781700631179
+status: 3
+tags: []
+user_id: bhoob

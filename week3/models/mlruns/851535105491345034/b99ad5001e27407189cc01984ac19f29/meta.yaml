@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bhoob/OneDrive/Documents/FinSight-AI/week3/models/mlruns/851535105491345034/b99ad5001e27407189cc01984ac19f29/artifacts
+end_time: 1781700668150
+entry_point_name: ''
+experiment_id: '851535105491345034'
+lifecycle_stage: active
+run_id: b99ad5001e27407189cc01984ac19f29
+run_name: LSTM_BAJFINANCE.NS
+run_uuid: b99ad5001e27407189cc01984ac19f29
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781700659196
+status: 3
+tags: []
+user_id: bhoob
