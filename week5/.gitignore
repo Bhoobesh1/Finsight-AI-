@@ -1,0 +1,8 @@
+.env
+db/finsight.db
+saved_models/*.pt
+saved_models/*.pkl
+saved_models/*.json
+__pycache__/
+*.pyc
+.DS_Store
