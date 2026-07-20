@@ -1,0 +1,10 @@
+.env
+db/finsight.db
+saved_models/*.pt
+saved_models/*.pkl
+saved_models/*.json
+vector_store/faiss_index.bin
+vector_store/metadata.json
+__pycache__/
+*.pyc
+.DS_Store
